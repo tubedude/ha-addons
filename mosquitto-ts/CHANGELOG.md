@@ -1,5 +1,15 @@
 # Changelog
 
+## 7.2.3
+
+- Update mosquitto to 2.1.4. This includes the 2.1.3 security fixes, see
+  [Mosquitto changelog](https://mosquitto.org/ChangeLog.txt)
+- Update Tailscale to 1.106.4
+
+## 7.2.2
+
+- Update Tailscale to 1.102.4
+
 ## 7.2.1
 
 - Fix 7.2.0 failing to start. Removing `auth_opt_http_superuser_uri` and
