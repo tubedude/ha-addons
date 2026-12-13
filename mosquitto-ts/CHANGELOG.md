@@ -1,5 +1,9 @@
 # Changelog
 
+## 7.2.4
+
+- Update Tailscale to 1.106.5
+
 ## 7.2.3
 
 - Update mosquitto to 2.1.4. This includes the 2.1.3 security fixes, see
